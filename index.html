@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wang Visual Studio | Commercial 3D Product Visualization & Global Product Video</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span data-i18n="brand">汪涛商业 3D 视觉工作室</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#work" data-i18n="nav_work">线框交互对比</a>
+        <a href="#reels" data-i18n="nav_reels">工业与产品动态</a>
+        <a href="#pricing" data-i18n="nav_pricing">明码套餐</a>
+        <a href="#process" data-i18n="nav_process">交付流程</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switch">
+          <button class="lang-btn active" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav_cta">免费评估报价</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="work">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker" data-i18n="kicker">商业 3D 产品渲染 · 工业三维原理动画 · 外贸出海英文宣传片</div>
+          <h1>
+            <span data-i18n="hero_title_1">省掉 80% 实拍成本，打造 </span>
+            <span class="accent-text" data-i18n="hero_title_accent">电影级 4K 商业 3D 视觉</span>
+          </h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            专为外贸制造工厂、亚马逊及独立站跨境品牌打造：无需寄样棚拍，最快 48 小时交付 4K 产品渲染图、360° 旋转动画、工业内部爆炸拆解与母语级英文出海宣传片。
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary" data-i18n="cta_primary">预约单品 3D 效果评估</a>
+            <a href="#pricing" class="btn btn-ghost" data-i18n="cta_secondary">查看透明报价</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric"><strong data-i18n="m1_val">48h</strong><span data-i18n="m1_lbl">最快出首版光影预览</span></div>
+            <div class="metric"><strong data-i18n="m2_val">100%</strong><span data-i18n="m2_lbl">可控精模（随时改色换标）</span></div>
+            <div class="metric"><strong data-i18n="m3_val">4K</strong><span data-i18n="m3_lbl">适配国际站 / 亚马逊 / 展会</span></div>
+          </div>
+        </div>
+
+        <div class="slider-shell">
+          <div class="compare-box" id="compareBox">
+            <img id="compareAfter" src="assets/sculpture_final.jpg" alt="Final 4K Commercial 3D Render" />
+            <img id="compareBefore" class="compare-before" src="assets/sculpture_holo.jpg" alt="3D Wireframe Topology" />
+            <div class="compare-beam" id="compareBeam"></div>
+            <div class="compare-handle" id="compareHandle">◄►</div>
+            <span class="compare-badge badge-left" data-i18n="badge_left">3D 精密拓扑 · 线框结构</span>
+            <span class="compare-badge badge-right" data-i18n="badge_right">4K 商业棚拍成片</span>
+            <span class="compare-hint" data-i18n="drag_hint">← 左右拖动激光线，查看真实结构到成片蜕变 →</span>
+          </div>
+          <div class="slider-tabs">
+            <button class="slider-tab active" data-i18n="tab_0">镜面金属雕塑</button>
+            <button class="slider-tab" data-i18n="tab_1">工业阀门拆解</button>
+            <button class="slider-tab" data-i18n="tab_2">高端咖啡机</button>
+            <button class="slider-tab" data-i18n="tab_3">3C 无线耳机</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reels">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="reels_title">动态展示：工业原理拆解与产品 360° 旋转</h2>
+          <p data-i18n="reels_sub">让海外买家 3 秒看懂产品内部结构与高端质感，显著拉升阿里国际站询盘与亚马逊转化率。</p>
+        </div>
+        <div class="reel-grid">
+          <article class="reel-card">
+            <video src="assets/valve_flow.mp4" controls muted loop playsinline preload="metadata" poster="assets/valve_final.jpg"></video>
+            <div class="reel-meta">
+              <h3 data-i18n="r1_t">工业阀门：3D 爆炸拆解与内部流道演示</h3>
+              <p data-i18n="r1_d">把肉眼看不见的内部流道、密封结构与装配逻辑立体可视化，外贸展会与国际站主图利器。</p>
+            </div>
+          </article>
+          <article class="reel-card">
+            <video src="assets/showreel_60s.mp4" controls playsinline preload="metadata" poster="assets/sculpture_final.jpg"></video>
+            <div class="reel-meta">
+              <h3 data-i18n="r2_t">60 秒商业 3D 出海英文宣传片精选</h3>
+              <p data-i18n="r2_d">精密硬件光影、流体质感与纯正浑厚英文母语配音、字幕一站交付，告别中式英语尬配。</p>
+            </div>
+          </article>
+          <article class="reel-card">
+            <video src="assets/headphones_360.mp4" controls muted loop playsinline preload="metadata" poster="assets/headphones_final.jpg"></video>
+            <div class="reel-meta">
+              <h3 data-i18n="r3_t">跨境电商 360° 丝滑旋转与多配色渲染</h3>
+              <p data-i18n="r3_d">一次建模无限复用，轻松产出亚马逊主图、A+ 场景图与 TikTok 竖屏广告素材。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="pricing_title">明码标价产品化套餐（无隐形加价）</h2>
+          <p data-i18n="pricing_sub">先用低门槛单品测试包验证效果，满意后再升级整套出海视频或季度视觉包月。</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="price-tier" data-i18n="p1_tier">引流破冰款</div>
+            <div class="price-name" data-i18n="p1_name">单品 3D 视觉升级测试包</div>
+            <div class="price-amount" data-i18n="p1_price">¥499</div>
+            <div class="price-turnaround" data-i18n="p1_time">2 天极速交付 · 含 2 轮微调</div>
+            <ul class="price-list">
+              <li data-i18n="p1_f1">1 款产品 3D 精修建模（支持图纸或实拍图）</li>
+              <li data-i18n="p1_f2">3 张 4K 商业棚拍/场景渲染图（含白底/透明底）</li>
+              <li data-i18n="p1_f3">1 条 6 秒 360° 丝滑旋转展示视频</li>
+              <li data-i18n="p1_f4">后续换配色/换英文贴标按超低加项价快速出图</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost" data-i18n="pkg_cta">咨询此套餐</a>
+          </div>
+
+          <div class="price-card featured">
+            <span class="pop-badge" data-i18n="p2_badge">外贸爆款</span>
+            <div class="price-tier" data-i18n="p2_tier">出海主力款</div>
+            <div class="price-name" data-i18n="p2_name">30 秒外贸英文 3D 产品演示片</div>
+            <div class="price-amount" data-i18n="p2_price">¥2,999</div>
+            <div class="price-turnaround" data-i18n="p2_time">4–5 天交付 · 含 2 轮集中修改</div>
+            <ul class="price-list">
+              <li data-i18n="p2_f1">30 秒 1080p/4K 3D 外观 + 核心结构爆炸/原理动画</li>
+              <li data-i18n="p2_f2">纯正欧美母语级浑厚男声/女声英文配音 + 英文字幕</li>
+              <li data-i18n="p2_f3">附赠 5 张同款 4K 亚马逊/国际站高清主图渲染</li>
+              <li data-i18n="p2_f4">同步输出横屏（展会/官网）+ 竖屏（社媒）双版本</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary" data-i18n="pkg_cta">咨询此套餐</a>
+          </div>
+
+          <div class="price-card">
+            <div class="price-tier" data-i18n="p3_tier">跨境多 SKU 优选</div>
+            <div class="price-name" data-i18n="p3_name">季度/月度品牌视觉包月</div>
+            <div class="price-amount" data-i18n="p3_price">¥3,999/月</div>
+            <div class="price-turnaround" data-i18n="p3_time">专属排期 · 持续上新护航</div>
+            <ul class="price-list">
+              <li data-i18n="p3_f1">每月 15 张多配色、多场景 4K 商业渲染图</li>
+              <li data-i18n="p3_f2">每月 4 条海外社媒/国际站 3D 产品短视频</li>
+              <li data-i18n="p3_f3">新品未开模前即可先出 4K 渲染图测款预售</li>
+              <li data-i18n="p3_f4">支持对公普票代开与长期稳定排期保障</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost" data-i18n="pkg_cta">咨询此套餐</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="proc_title">透明 4 步标准化交付（绝不货不对板）</h2>
+          <p data-i18n="proc_sub">每一步确认通过后再进下一环，50% 定金开工、尾款付清发高清无水印成品。</p>
+        </div>
+        <div class="process-grid">
+          <div class="step-card"><div class="step-num">STEP 01</div><h3 data-i18n="s1_t">1. 发送资料与需求</h3><p data-i18n="s1_d">提供产品多角度照片、CAD/STEP 图纸或参考链接，确认卖点与交期。</p></div>
+          <div class="step-card"><div class="step-num">STEP 02</div><h3 data-i18n="s2_t">2. 白模结构与机位确认</h3><p data-i18n="s2_d">24–48 小时出白模与构图预览，锁定结构比例与运动轨迹。</p></div>
+          <div class="step-card"><div class="step-num">STEP 03</div><h3 data-i18n="s3_t">3. 材质光影静帧验收</h3><p data-i18n="s3_d">确认金属、玻璃、磨砂、英文丝印及场景光影后再进最终 4K 精渲。</p></div>
+          <div class="step-card"><div class="step-num">STEP 04</div><h3 data-i18n="s4_t">4. 全渠道高清交付</h3><p data-i18n="s4_d">交付 4K 无水印高清图与多比例 MP4 成品，直接上架国际站/亚马逊/展会。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <h2 data-i18n="contact_title">发一张产品实拍图，免费评估 3D 升级方案</h2>
+          <p data-i18n="contact_sub">不管是工业机械、精密五金、小家电还是跨境 3C/美妆，发来参考图即可在 4 小时内获得清晰周期与报价。</p>
+          <div class="contact-cards">
+            <div class="contact-item"><span data-i18n="c1_lbl">微信直连（推荐）</span><strong data-i18n="c1_val">18653871511</strong></div>
+            <div class="contact-item"><span data-i18n="c2_lbl">商务邮箱</span><strong data-i18n="c2_val">hongmeisong94@gmail.com</strong></div>
+            <div class="contact-item"><span data-i18n="c3_lbl">合作保障</span><strong data-i18n="c3_val">50% 定金开工 · 支持正规发票 · 4 小时内响应</strong></div>
+          </div>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+            <button type="button" id="copyWechatBtn" class="btn btn-primary" data-i18n="copy_wx">一键复制微信号：18653871511</button>
+            <a href="mailto:hongmeisong94@gmail.com?subject=3D%20Product%20Visual%20Inquiry" class="btn btn-ghost" data-i18n="contact_btn">邮件发送产品需求</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" data-i18n="footer">© 2026 汪涛商业 3D 视觉工作室 · 工业三维动画与跨境产品视觉专家</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
